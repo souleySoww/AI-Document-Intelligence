@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data and models (rebuilt by scripts)
+data/*
+!data/README.md
+models/
+*.faiss
+*.pt
+*.safetensors
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
