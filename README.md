@@ -8,7 +8,7 @@ from classical NLP to Large Language Models and Retrieval-Augmented Generation (
 ## Roadmap
 
 - [x] Project setup
-- [ ] Data collection
+- [x] Data collection
 - [ ] Preprocessing, Bag-of-Words, TF-IDF, LDA
 - [ ] Semantic search
 - [ ] LSTM vs DistilBERT classification
@@ -39,6 +39,7 @@ python -m spacy download en_core_web_sm
 pip install -e .
 pytest
 ```
+To rebuild the dataset, see [docs/DATASET.md](docs/DATASET.md).
 
 ## Compute
 
