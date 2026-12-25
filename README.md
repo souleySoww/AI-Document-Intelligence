@@ -44,7 +44,3 @@ pytest
 
 Development runs on a CPU laptop with 8 GB of RAM. GPU workloads (fine-tuning,
 large-scale embedding) run on Google Colab with a T4 GPU.
-
-## Use of AI tools
-
-See [docs/AI_USAGE.md](docs/AI_USAGE.md).
