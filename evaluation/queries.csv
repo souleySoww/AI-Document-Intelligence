@@ -1,0 +1,13 @@
+query_id,type,query
+q01,keyword,tactile sensing for robot manipulation
+q02,keyword,privacy attacks on language models
+q03,keyword,vector search with graph indexes
+q04,keyword,object detection in satellite imagery
+q05,keyword,hallucination in large language models
+q06,paraphrase,teaching machines to walk like people
+q07,paraphrase,finding things faster in huge data collections
+q08,paraphrase,spotting text that was not written by a human
+q09,paraphrase,keeping autonomous assistants from doing dangerous things
+q10,paraphrase,helping computers understand what is in a picture
+q11,paraphrase,making chatbots answer more quickly and cheaply
+q12,paraphrase,cars that drive themselves safely
