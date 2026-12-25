@@ -12,7 +12,8 @@ INPUT_PATH = config.PROCESSED_DIR / "documents.jsonl"
 OUTPUT_PATH = config.PROCESSED_DIR / "tokens.jsonl"
 
 # Frequent in scientific papers but carry no topic information
-DOMAIN_STOP_WORDS = {"et", "al", "fig", "figure", "eq", "section", "appendix", "arxiv"}
+DOMAIN_STOP_WORDS = {"et", "al", "fig", "figure", "eq", "section", "appendix", 
+                     "arxiv", "url", "preprint"}
 
 
 def load_nlp():
