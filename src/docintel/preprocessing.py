@@ -11,6 +11,9 @@ from docintel import config
 INPUT_PATH = config.PROCESSED_DIR / "documents.jsonl"
 OUTPUT_PATH = config.PROCESSED_DIR / "tokens.jsonl"
 
+# Frequent in scientific papers but carry no topic information
+DOMAIN_STOP_WORDS = {"et", "al", "fig", "figure", "eq", "section", "appendix", "arxiv"}
+
 
 def load_nlp():
     """Load spaCy without the components we do not need."""
@@ -18,8 +21,13 @@ def load_nlp():
 
 
 def is_useful(token):
-    """Keep alphabetic words that are not stop words."""
-    return token.is_alpha and not token.is_stop and len(token) > 1
+    """Keep alphabetic words that are not general or domain stop words."""
+    return (
+        token.is_alpha
+        and not token.is_stop
+        and len(token) > 1
+        and token.lemma_.lower() not in DOMAIN_STOP_WORDS
+    )
 
 
 def preprocess(nlp, texts):
