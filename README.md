@@ -9,7 +9,7 @@ from classical NLP to Large Language Models and Retrieval-Augmented Generation (
 
 - [x] Project setup
 - [x] Data collection
-- [ ] Preprocessing, Bag-of-Words, TF-IDF, LDA
+- [x] Preprocessing, Bag-of-Words, TF-IDF, LDA
 - [ ] Semantic search
 - [ ] LSTM vs DistilBERT classification
 - [ ] RAG pipeline
