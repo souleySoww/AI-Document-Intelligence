@@ -12,7 +12,7 @@ from classical NLP to Large Language Models and Retrieval-Augmented Generation (
 - [x] Preprocessing, Bag-of-Words, TF-IDF, LDA
 - [x] Semantic search
 - [x] LSTM vs DistilBERT classification
-- [ ] RAG pipeline
+- [x] RAG pipeline
 - [ ] Streamlit app
 - [ ] Evaluation
 - [ ] Technical report
@@ -38,6 +38,8 @@ pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 pip install -e .
 pytest
+ollama pull qwen3.5:2b-q4_K_M
+vector_store
 ```
 To rebuild the dataset, see [docs/DATASET.md](docs/DATASET.md).
 
