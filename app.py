@@ -87,7 +87,7 @@ def main():
             st.warning(NO_ANSWER)
         
         else:
-            st.markdown(result(["answer"]))
+            st.markdown(result["answer"])
             show_sources(result["sources"])
         
         st.caption(f"Response time: {result["seconds"]:.1f} s")
