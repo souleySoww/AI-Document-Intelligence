@@ -7,7 +7,7 @@ from docintel.llm import generate
 from docintel.vector_store import VectorStore
 
 NO_ANSWER = "I cannot find sufficient information in the document collection."
-TOP_K = 5
+TOP_K = 8
 MIN_SCORE = 0.3
 
 SYSTEM_PROMPT = f"""You answer questions about scientific papers.
