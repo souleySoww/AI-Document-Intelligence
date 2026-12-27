@@ -85,7 +85,7 @@ def main():
         if scores["macro_f1"] > best_f1 :
             best_f1 = scores["macro_f1"]
             model.save_pretrained(MODEL_DIR)
-
+            tokenizer.save_pretrained(MODEL_DIR)
     duration = time.time() - start
     model = AutoModelForSequenceClassification.from_pretrained(MODEL_DIR).to(device)
     y_true, y_pred = predict(model, loaders["test"], device)

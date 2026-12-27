@@ -13,7 +13,7 @@ from classical NLP to Large Language Models and Retrieval-Augmented Generation (
 - [x] Semantic search
 - [x] LSTM vs DistilBERT classification
 - [x] RAG pipeline
-- [ ] Streamlit app
+- [x] Streamlit app
 - [ ] Evaluation
 - [ ] Technical report
 
@@ -47,3 +47,14 @@ To rebuild the dataset, see [docs/DATASET.md](docs/DATASET.md).
 
 Development runs on a CPU laptop with 8 GB of RAM. GPU workloads (fine-tuning,
 large-scale embedding) run on Google Colab with a T4 GPU.
+
+
+## Application
+
+Features: chat with cited and highlighted passages, TF-IDF vs embedding search,
+document library, PDF/TXT upload, summaries and classification.
+
+![Application screenshot](docs/images/app.png)
+
+
+No powerful machine? Use [the Colab notebook](notebooks/03_streamlit_app_colab.ipynb).
