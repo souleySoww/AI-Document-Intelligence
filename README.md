@@ -14,7 +14,7 @@ from classical NLP to Large Language Models and Retrieval-Augmented Generation (
 - [x] LSTM vs DistilBERT classification
 - [x] RAG pipeline
 - [x] Streamlit app
-- [ ] Evaluation
+- [x] Evaluation
 - [ ] Technical report
 
 ## Project structure
