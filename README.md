@@ -15,7 +15,7 @@ from classical NLP to Large Language Models and Retrieval-Augmented Generation (
 - [x] RAG pipeline
 - [x] Streamlit app
 - [x] Evaluation
-- [ ] Technical report
+- [x] Technical report
 
 ## Project structure
 
