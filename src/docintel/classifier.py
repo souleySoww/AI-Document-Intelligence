@@ -25,14 +25,19 @@ class Classifier:
 
 
 
-    def predict(self, text):
-        """Return the category name and its probability."""
+    def probabilities(self, text):
+        """Return the probability of every category."""
         inputs = self.tokenizer(
-            text, truncation=True, max_length=MAX_LENGTH,return_tensors="pt"
+            text, truncation=True, max_length=MAX_LENGTH, return_tensors="pt"
         )
         with torch.no_grad():
-            probabilities = self.model(**inputs).logits.softmax(dim=1)[0]
-        best = int(probabilities.argmax())
-        return config.CATEGORIES[LABELS[best]], float(probabilities[best])
+            values = self.model(**inputs).logits.softmax(dim=1)[0].tolist()
+        return {config.CATEGORIES[label]: p for label, p in zip(LABELS, values)}
 
+
+    def predict(self, text):
+        """Return the most likely category and its probability."""
+        scores = self.probabilities(text)
+        best = max(scores, key=scores.get)
+        return best, scores[best]
     
