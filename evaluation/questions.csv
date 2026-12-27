@@ -1,0 +1,31 @@
+question_id,answerable,question,expected_answer,arxiv_id,page,evidence
+q01,1,What compression range does Native Compressed Attention reach while staying comparable to the uncompressed model?,"4 to 8 times compression, on all three models",2612.00550v1,1,4–8×
+q02,1,In which two ways does Native Compressed Attention compress the KV cache non-uniformly?,"Across tokens (important tokens kept, others summarized) and across attention heads (per-head anchor budget)",2612.00550v1,1,Across attention heads
+q03,1,How much did adding CogLLM's learned projection raise the mean Pearson correlation?,From 0.510 to 0.726 across 12 high-agreement measures,2612.00486v1,1,0.510 to 0.726
+q04,1,How did calibration change the MAE of CogLLM's first-report predictions on the evaluation families?,"MAE fell from 28.9 to 25.4 points, with an uncertain interval",2612.00486v1,13,28.9 to 25.4
+q05,1,Which model achieved the highest external Micro-F1 in the aviation safety study?,"R-GCN, with 0.8596",2612.00376v1,1,0.8596
+q06,1,What share of inappropriate tool calls does T-Lens stop on BFCL at a 5% false positive rate?,52%,2611.41747v1,1,52%
+q07,1,"In T-Lens, how many inappropriate calls does entropy alone prevent on BFCL?",34.9%,2611.41747v1,6,34.9
+q08,1,On which benchmark is Adapt-ICL evaluated?,The EMBER2024 malware benchmark,2612.00300v1,1,EMBER2024
+q09,1,What support window size and demonstration budget does Adapt-ICL use?,Window W = 4 and demonstration budget k = 6,2612.00300v1,8,demonstration budget was fixed
+q10,1,How much faster does BlockGuard aggregate than MaskCrypt in one function?,1.9 to 2.1 times faster,2612.00377v1,1,1.9–2.1×
+q11,1,"How large can BlockGuard's encrypted shards be, in number of values?",Up to 8.3 million values,2612.00377v1,4,8.3M
+q12,1,"Which architecture gets the highest multi-class accuracy for encrypted traffic classification, and how much on Flow+L7?","CNN-AGRU, 94.60%",2612.00227v1,1,94.60%
+q13,1,What share of side-effecting injection goals does the controlled autonomy gateway block on AgentDojo?,88.9%,2611.41714v1,1,88.9%
+q14,1,"According to the study on abstention in 3D-LLMs, what determines whether GRPO helps?",The starting checkpoint: sampled groups must already contain both behaviors,2612.00442v1,1,starting checkpoint
+q15,1,What information does the evidence head use to decide whether a frozen 3D-LLM should abstain?,The question and the projected point tokens,2612.00479v1,1,point-token
+q16,1,How much does LoRATv3-B224 improve the SUC score on LaSOT over LoRATv2?,From 72.0% to 74.7%,2612.00520v1,1,74.7%
+q17,1,How many real-world datasets are used in the study on pairing ANN indexes?,20 datasets,2612.00247v1,1,20 real-world datasets
+q18,1,"What average error reduction does Hybrid-PDP achieve for count, sum and max queries?",16.56 times (median 6.61 times) over the best baseline,2611.40750v1,1,16.56×
+q19,1,How many experts are in the lake used by TaxoReview for panel expansion?,240K experts,2611.41203v1,1,240K
+q20,1,What success rate does RoMA-27B achieve on high-precision real-world tasks?,76.7% across 30 trials,2611.41797v1,1,76.7%
+q21,1,How much does ARISE improve mean task success with finetuning?,From 10.6% to 91.9%,2612.00146v1,1,91.9%
+q22,1,How long does ASAP need per plan on the real robot handover task?,0.04 seconds,2611.41794v1,1,0.04 s
+q23,1,Why is vision alone insufficient for robotic object manipulation?,"It cannot reliably capture contact conditions, friction, compliance, slip or interactions under occlusion",2612.00432v1,1,vision alone cannot
+q24,1,What limit of partial encryption does BlockGuard report?,An attacker using only the unencrypted weights can still reconstruct training images,2612.00377v1,1,reconstructs training images
+q25,0,What was the total electricity cost in euros of running the learned index benchmarks?,Not in the collection,,,
+q26,0,How much did it cost in US dollars to fine-tune Native Compressed Attention?,Not in the collection,,,
+q27,0,What is the annual funding budget of the TaxoReview project?,Not in the collection,,,
+q28,0,What is the purchase price of the Pika gripper used with RoMA?,Not in the collection,,,
+q29,0,What is the recipe for a chocolate cake?,Not in the collection,,,
+q30,0,Who won the 2022 FIFA World Cup?,Not in the collection,,,
